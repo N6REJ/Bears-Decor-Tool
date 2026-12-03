@@ -40,11 +40,11 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 
 | Metric | Value |
 |---|---|
-| Total | 17 |
-| Day | 0 |
-| Week | 0 |
-| Month | 0 |
-| Year | 15 (partial) |
+| Total | 18 |
+| Day | 0 (partial) |
+| Week | 1 |
+| Month | 1 |
+| Year | 16 (partial) |
 
 | Field | Value |
 |---|---|
@@ -53,9 +53,9 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Update mode | daily |
 | Period | week `2026-W49`, month `Dec 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 29 |
-| Partial | year |
-| Generated at | `2026-12-01T22:26:29.171Z` |
+| Snapshots | 30 |
+| Partial | day, year |
+| Generated at | `2026-12-03T03:36:54.239Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears-Decor-Tool/main/stats/downloads.json)
 
