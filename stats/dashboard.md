@@ -53,9 +53,9 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Update mode | daily |
 | Period | week `2026-W52`, month `Dec 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 48 |
+| Snapshots | 49 |
 | Partial | year |
-| Generated at | `2026-12-22T11:16:16.241Z` |
+| Generated at | `2026-12-23T11:20:21.407Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears-Decor-Tool/main/stats/downloads.json)
 
