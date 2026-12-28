@@ -41,8 +41,8 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Metric | Value |
 |---|---|
 | Total | 22 |
-| Day | 2 |
-| Week | 2 |
+| Day | 0 |
+| Week | 0 |
 | Month | 5 |
 | Year | 20 (partial) |
 
@@ -51,11 +51,11 @@ Charts are generated on the first run. Customize them freely; only the data tabl
 | Repository | `N6REJ/Bears-Decor-Tool` |
 | CurseForge mod id | `1780871` |
 | Update mode | daily |
-| Period | week `2026-W52`, month `Dec 2026`, year `2026` |
+| Period | week `2026-W53`, month `Dec 2026`, year `2026` |
 | Window | 365 days |
-| Snapshots | 53 |
+| Snapshots | 54 |
 | Partial | year |
-| Generated at | `2026-12-27T11:01:46.764Z` |
+| Generated at | `2026-12-28T12:55:39.391Z` |
 
 Source data: [`stats/downloads.json`](https://raw.githubusercontent.com/N6REJ/Bears-Decor-Tool/main/stats/downloads.json)
 
