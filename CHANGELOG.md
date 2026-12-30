@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2026.12.30
 
 - Default nudge step (frames per press) for all four sliders is now 3, down from 5. Existing saved values are kept; `/bdt reset` restores 3.
 
