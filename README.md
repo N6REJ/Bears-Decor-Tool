@@ -6,7 +6,6 @@
 [![GitHub release](https://img.shields.io/github/release/N6REJ/Bears-Decor-Tool.svg)](https://GitHub.com/N6REJ/Bears-Decor-Tool/releases/)
 
 ![Supports](https://img.shields.io/badge/Supports-Retail-0B68D7)
-![Ready for](https://img.shields.io/badge/Ready_for-Retail-darkgreen)
 [![curse](https://img.shields.io/badge/Curseforge_Project_ID:-1780871-purple)](https://www.curseforge.com/wow/addons/bears-decor-tool)
 
 Micro-nudges the selected housing decor with the retail **Expert Decor** precision API.
