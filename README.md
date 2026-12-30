@@ -232,3 +232,9 @@ scripts/package.ps1        Optional local zip packaging
 
 A settings or profile panel, automatic show/hide, multi-axis movement, step
 presets, and automatic commits.
+
+## Support
+
+If you enjoy this addon, you can support development with a donation:
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-blue?logo=paypal)](https://www.paypal.me/BearLeeAble)
