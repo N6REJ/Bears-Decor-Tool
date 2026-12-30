@@ -1,6 +1,13 @@
 # Bears Decor Tool
 
-[![WoW Version](https://img.shields.io/badge/WoW-12.1.5-darkgreen)](https://worldofwarcraft.blizzard.com/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![GitHub](https://img.shields.io/badge/GitHub-Source-blue?logo=github)](https://github.com/N6REJ/Bears-Decor-Tool)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Size](https://img.shields.io/github/repo-size/N6REJ/Bears-Decor-Tool)
+[![Build Curse Release](https://github.com/N6REJ/Bears-Decor-Tool/actions/workflows/release.yml/badge.svg)](https://github.com/N6REJ/Bears-Decor-Tool/actions/workflows/release.yml)
+[![GitHub release](https://img.shields.io/github/release/N6REJ/Bears-Decor-Tool.svg)](https://GitHub.com/N6REJ/Bears-Decor-Tool/releases/)
+
+![Supports](https://img.shields.io/badge/Supports-Retail-0B68D7)
+![12.1.5](https://img.shields.io/badge/Ready_for-12.1.5-darkgreen)
+[![curse](https://img.shields.io/badge/Curseforge_Project_ID:-1780871-purple)](https://www.curseforge.com/wow/addons/bears-decor-tool)
 
 Micro-nudges the selected housing decor with the retail **Expert Decor** precision API.
 
